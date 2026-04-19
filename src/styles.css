@@ -1,0 +1,75 @@
+:root {
+  --color-bg: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-surface-2: #fbfcff;
+  --color-surface-offset: #eef2ff;
+  --color-text: #121826;
+  --color-text-muted: #4b5563;
+  --color-text-faint: #6b7280;
+  --color-border: #dde3ee;
+  --color-primary: #0f62fe;
+  --color-primary-hover: #0a4fd4;
+  --color-primary-light: #e7efff;
+  --color-success: #0f9d58;
+  --color-success-light: #e8f7ef;
+  --color-warning: #e09411;
+  --color-error: #d93025;
+  --color-error-light: #fdecec;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-16: 64px;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 28px;
+
+  --shadow-sm: 0 4px 14px rgba(17, 24, 39, 0.06);
+  --shadow-md: 0 10px 26px rgba(17, 24, 39, 0.12);
+  --transition: 0.18s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at 20% -20%, #eaf0ff 0%, transparent 40%),
+    radial-gradient(circle at 90% -30%, #e5f8ff 0%, transparent 36%),
+    var(--color-bg);
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.app-shell {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+@media (max-width: 700px) {
+  .app-shell {
+    padding: 24px 14px 40px;
+  }
+}

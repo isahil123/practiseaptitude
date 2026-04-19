@@ -1,0 +1,8 @@
+.panel { padding: var(--space-5); border-radius: var(--radius-lg); margin-top: var(--space-4); animation: slideIn 0.25s ease; }
+.correct { background: var(--color-success-light); border: 1px solid var(--color-success); }
+.wrong   { background: var(--color-error-light);   border: 1px solid var(--color-error); }
+.label { font-weight: 700; font-size: var(--text-sm); margin-bottom: var(--space-2); }
+.correct .label { color: var(--color-success); }
+.wrong .label { color: var(--color-error); }
+.exp { font-size: var(--text-sm); color: var(--color-text-muted); }
+@keyframes slideIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
